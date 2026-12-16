@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title">
+<title id="title">SaaS Replay — Find the SaaS your buyers already need.</title>
+<defs>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#35544f"/></pattern>
+<linearGradient id="fade"><stop stop-color="#101b20"/><stop offset="1" stop-color="#143833"/></linearGradient>
+</defs>
+<rect width="1200" height="340" rx="20" fill="url(#fade)"/>
+<rect x="710" width="480" height="340" fill="url(#grid)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="62" y="81" fill="#a4f7ae" font-size="18" font-weight="bold" letter-spacing="4">FOUNDER RESEARCH SKILL</text>
+<text x="56" y="188" fill="white" font-size="94" font-weight="bold" letter-spacing="-4">SaaS <tspan fill="#a4f7ae">Replay</tspan></text>
+<text x="62" y="258" font-size="30" fill="#dceae6">Find the SaaS your buyers already need.</text>
+</g>
+<g transform="translate(948 170)" fill="none" stroke="#82d8ac">
+<circle r="148" opacity=".15"/><circle r="116" opacity=".35"/>
+<path d="M-64 -60 A88 88 0 1 1 -86 19" stroke="#a4f7ae" stroke-width="15" stroke-linecap="round"/>
+<path d="M-69 -103 L-69 -52 L-18 -52" stroke="#a4f7ae" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-24 -35 L37 0 L-24 35Z" fill="white" stroke="white" stroke-linejoin="round" stroke-width="7"/>
+</g>
+</svg>
